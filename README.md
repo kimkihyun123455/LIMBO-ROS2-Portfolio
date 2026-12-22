@@ -6,11 +6,11 @@
 
 광주인공지능사관학교 7기 · 피지컬 AI · 팀 프로젝트
 
-<img src="limbo.png" alt="LIMBO 실물 로봇" width="280" />
+<img src="limbo.png" alt="LIMBO 실물 로봇" height="330" />
+&nbsp;
+<img src="https://github.com/user-attachments/assets/6438ee30-f627-487b-b169-69d5d5611eb1" alt="LIMBO 실내 자율주행 시연 GIF" height="330" />
 
-<sub>실물 로봇 LIMBO</sub>
-
-[**▶ 실내 자율주행 시연 영상 보기**](indoor-driving.mp4)
+<sub>실물 로봇 LIMBO · 실내 자율주행 시연</sub>
 
 ![ROS 2](https://img.shields.io/badge/ROS%202-Jazzy-22314E?style=flat-square)
 ![Gazebo](https://img.shields.io/badge/Gazebo-Harmonic-CA7221?style=flat-square)
@@ -19,6 +19,15 @@
 [프로젝트 소개](#프로젝트-소개) · [담당 업무](#담당-업무) · [시스템 구성](#시스템-구성) · [문제 해결](#문제-해결) · [개발 기록](#개발-기록)
 
 </div>
+
+<details>
+<summary>실내 자율주행 전체 영상 보기</summary>
+
+https://github.com/user-attachments/assets/9b076786-234f-461f-b120-a22ccff7d7b0
+
+[원본 MP4 다운로드](indoor-driving.mp4)
+
+</details>
 
 ## 프로젝트 소개
 
