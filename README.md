@@ -6,6 +6,12 @@
 
 광주인공지능사관학교 7기 · 피지컬 AI · 팀 프로젝트
 
+<img src="limbo.png" alt="LIMBO 실물 로봇" width="280" />
+
+<sub>실물 로봇 LIMBO</sub>
+
+[**▶ 실내 자율주행 시연 영상 보기**](indoor-driving.mp4)
+
 ![ROS 2](https://img.shields.io/badge/ROS%202-Jazzy-22314E?style=flat-square)
 ![Gazebo](https://img.shields.io/badge/Gazebo-Harmonic-CA7221?style=flat-square)
 ![Nav2](https://img.shields.io/badge/Nav2-MPPI-287C8E?style=flat-square)
